@@ -1,0 +1,22 @@
+@"
+# Node
+node_modules/
+dist/
+.angular/
+
+# Java
+target/
+*.class
+
+# Secrets
+.env
+.env.*
+application.properties
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+"@ | Set-Content . git ignore
